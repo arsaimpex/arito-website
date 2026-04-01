@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gh auth:*)",
+      "Bash(brew install:*)",
+      "Bash(git config:*)",
+      "Bash(curl -s -X POST https://api.github.com/user/repos -H \"Accept: application/vnd.github+json\")",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
