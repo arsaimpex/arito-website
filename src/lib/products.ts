@@ -1,0 +1,200 @@
+export interface Product {
+  slug: string;
+  name: string;
+  shortDescription: string;
+  description: string;
+  features: string[];
+  applications: string[];
+  icon: string;
+}
+
+export const products: Product[] = [
+  {
+    slug: "mdf",
+    name: "MDF",
+    shortDescription:
+      "Medium Density Fibreboard — engineered for precision, consistency, and a flawless finish across furniture, interiors, and architectural applications.",
+    description:
+      "Medium Density Fibreboard (MDF) is an engineered wood product made from wood fibres bonded under heat and pressure. Known for its smooth surface, uniform density, and excellent machinability, MDF is a preferred choice for furniture, cabinetry, and interior design projects. We supply MDF in a wide range of thicknesses and grades to suit every requirement.",
+    features: [
+      "Smooth, uniform surface ideal for painting and laminating",
+      "Consistent density throughout the board",
+      "Easy to cut, drill, and machine",
+      "Available in multiple thicknesses (2.5mm to 25mm)",
+      "Moisture-resistant and fire-retardant options available",
+    ],
+    applications: [
+      "Modular furniture & kitchen cabinets",
+      "Wall panelling & partitions",
+      "Shelving & display units",
+      "Speaker boxes & crafts",
+      "False ceilings",
+    ],
+    icon: "M4 6h16M4 12h16M4 18h16",
+  },
+  {
+    slug: "plywood",
+    name: "Plywood",
+    shortDescription:
+      "Multi-layered structural plywood — built for strength, stability, and versatile performance in construction and interior work.",
+    description:
+      "Plywood is a versatile engineered wood panel made from thin layers of wood veneer glued together, with adjacent layers having their grain rotated for enhanced strength and dimensional stability. Our plywood range includes commercial, marine, structural, and decorative grades sourced from India's most trusted mills.",
+    features: [
+      "High strength-to-weight ratio",
+      "Excellent dimensional stability",
+      "Available in BWR, BWP, and marine grades",
+      "Wide range of thicknesses (4mm to 25mm)",
+      "ISI-certified options available",
+    ],
+    applications: [
+      "Furniture manufacturing",
+      "Construction shuttering",
+      "Flooring & roofing",
+      "Vehicle body building",
+      "Packaging & crating",
+    ],
+    icon: "M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10",
+  },
+  {
+    slug: "flexi-plywood",
+    name: "Flexi Plywood",
+    shortDescription:
+      "Bendable plywood engineered to curve — ideal for creating flowing forms, rounded furniture, and custom architectural features.",
+    description:
+      "Flexi Plywood is a specially engineered plywood designed to bend and curve without cracking or breaking. Made with a specific grain orientation that allows flexibility in one direction, it is the material of choice for curved furniture, cylindrical columns, arched doorways, and other creative interior applications.",
+    features: [
+      "Bends easily along one axis without cracking",
+      "Available in both cross-grain and long-grain flex",
+      "Lightweight yet strong",
+      "Can be laminated with decorative surfaces",
+      "Available in various thicknesses (3mm to 12mm)",
+    ],
+    applications: [
+      "Curved furniture & reception desks",
+      "Cylindrical columns & pillars",
+      "Arched doorways & window frames",
+      "Exhibition & retail displays",
+      "Ceiling features & wall cladding",
+    ],
+    icon: "M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15",
+  },
+  {
+    slug: "hardboard",
+    name: "Hardboard",
+    shortDescription:
+      "High-density fibreboard — a cost-effective, smooth-surfaced panel for backing, underlayment, and general utility applications.",
+    description:
+      "Hardboard is a high-density fibreboard manufactured by pressing wood fibres at extremely high temperatures and pressures. It produces a strong, smooth, and cost-effective panel that is widely used in furniture backing, door skins, underlayment, and packaging. We supply standard, tempered, and perforated varieties.",
+    features: [
+      "Extremely smooth one-side surface",
+      "High density and impact resistance",
+      "Cost-effective alternative to plywood",
+      "Available in standard and tempered grades",
+      "Perforated options for pegboard applications",
+    ],
+    applications: [
+      "Furniture backing & drawer bottoms",
+      "Door skins & flush doors",
+      "Underlayment for flooring",
+      "Packaging & die-cutting",
+      "Pegboards & display systems",
+    ],
+    icon: "M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7",
+  },
+  {
+    slug: "laminates-veneers",
+    name: "Laminates & Veneers",
+    shortDescription:
+      "Decorative laminates and natural veneers — the finishing layer that transforms surfaces with colour, texture, and character.",
+    description:
+      "We supply a comprehensive range of decorative laminates and natural wood veneers for surface finishing. Our laminates are available in hundreds of colours, textures, and finishes — from solid colours to wood grains, stone textures, and abstract patterns. Our veneers are sourced from the finest timber to bring natural beauty to furniture and interiors.",
+    features: [
+      "Extensive range of colours, textures, and patterns",
+      "High-pressure and low-pressure laminate options",
+      "Natural wood veneers in multiple species",
+      "Scratch-resistant and anti-bacterial options",
+      "UV-resistant for exterior-grade use",
+    ],
+    applications: [
+      "Furniture surface finishing",
+      "Kitchen countertops & cabinets",
+      "Wall cladding & panelling",
+      "Commercial interiors & retail",
+      "Door & table top surfaces",
+    ],
+    icon: "M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01",
+  },
+  {
+    slug: "wpc-pvc",
+    name: "WPC / PVC Boards",
+    shortDescription:
+      "Waterproof composite and PVC panels — termite-proof, zero-maintenance boards for moisture-prone and high-durability environments.",
+    description:
+      "WPC (Wood Plastic Composite) and PVC (Polyvinyl Chloride) boards are the modern alternative to traditional wood products. These boards are 100% waterproof, termite-proof, and require zero maintenance — making them ideal for kitchens, bathrooms, outdoor furniture, and commercial spaces exposed to moisture.",
+    features: [
+      "100% waterproof and termite-proof",
+      "Zero maintenance required",
+      "Will not warp, swell, or delaminate",
+      "Can be cut, drilled, and screwed like wood",
+      "Fire-retardant options available",
+    ],
+    applications: [
+      "Kitchen cabinets & bathroom vanities",
+      "Outdoor furniture & decking",
+      "Commercial & hospitality interiors",
+      "Signage & display boards",
+      "Partition walls & false ceilings",
+    ],
+    icon: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4",
+  },
+  {
+    slug: "softboard",
+    name: "Softboard",
+    shortDescription:
+      "Low-density insulation fibreboard — lightweight panels for pinning, sound dampening, and thermal insulation.",
+    description:
+      "Softboard (also known as insulation board) is a low-density fibreboard made from natural wood fibres. It offers excellent thermal and acoustic insulation properties and is commonly used as pin-up boards, bulletin boards, and for wall and ceiling insulation. It is eco-friendly, lightweight, and easy to install.",
+    features: [
+      "Excellent thermal and acoustic insulation",
+      "Lightweight and easy to handle",
+      "Self-healing pin surface",
+      "Eco-friendly natural fibre composition",
+      "Available in various thicknesses and sizes",
+    ],
+    applications: [
+      "Pin-up & bulletin boards",
+      "Wall & ceiling insulation",
+      "Acoustic treatment in studios & offices",
+      "Underlayment for flooring",
+      "Craft & display boards",
+    ],
+    icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2",
+  },
+  {
+    slug: "rubberwood",
+    name: "Rubberwood",
+    shortDescription:
+      "Sustainable plantation hardwood — a dense, workable timber prized for solid furniture, flooring, and structural joinery.",
+    description:
+      "Rubberwood is a sustainable hardwood sourced from rubber tree plantations (Hevea brasiliensis) after their latex-producing life cycle is complete. It is a dense, workable timber with an attractive light grain, making it ideal for solid furniture, flooring, and joinery. We supply kiln-dried, treated rubberwood in various dimensions.",
+    features: [
+      "Sustainable and eco-friendly timber source",
+      "Dense, strong, and durable",
+      "Attractive light colour with fine grain",
+      "Easy to work with — turns, carves, and finishes well",
+      "Kiln-dried and chemically treated for longevity",
+    ],
+    applications: [
+      "Solid wood furniture",
+      "Flooring & staircases",
+      "Door & window frames",
+      "Kitchen chopping boards & utensils",
+      "Toys & handicrafts",
+    ],
+    icon: "M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z",
+  },
+];
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug);
+}
