@@ -80,7 +80,7 @@
   <!-- Inner circle -->
   <circle cx="100" cy="100" r="68" fill="none" stroke="#1a1a1a" stroke-width="3"/>
   <!-- ARITO text -->
-  <text x="100" y="108" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="38" font-weight="400" fill="#1a1a1a" letter-spacing="3">ARITO</text>
+  <text x="100" y="107" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="30" font-weight="400" fill="#1a1a1a" letter-spacing="4">ARITO</text>
   <!-- TM symbol -->
-  <text x="162" y="93" font-family="'Times New Roman', Georgia, serif" font-size="10" fill="#1a1a1a">TM</text>
+  <text x="148" y="93" font-family="'Times New Roman', Georgia, serif" font-size="8" fill="#1a1a1a">TM</text>
 </svg>

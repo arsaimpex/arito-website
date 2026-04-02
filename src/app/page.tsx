@@ -56,7 +56,7 @@ export default function Home() {
               <p className="text-sm text-gray-500 mt-1">Offices Across India</p>
             </div>
             <div>
-              <p className="text-3xl sm:text-4xl font-bold text-gray-900">PAN</p>
+              <p className="text-3xl sm:text-4xl font-bold text-gray-900">ALL</p>
               <p className="text-sm text-gray-500 mt-1">India Supply Network</p>
             </div>
           </div>
@@ -244,7 +244,7 @@ export default function Home() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                PAN India Network
+                ALL India Network
               </h3>
               <p className="text-gray-500 leading-relaxed">
                 With offices in Jaipur, Kolkata, and Mumbai, our logistics

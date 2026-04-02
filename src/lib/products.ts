@@ -6,6 +6,7 @@ export interface Product {
   features: string[];
   applications: string[];
   icon: string;
+  cataloguePdf?: string;
 }
 
 export const products: Product[] = [
@@ -20,7 +21,7 @@ export const products: Product[] = [
       "Smooth, uniform surface ideal for painting and laminating",
       "Consistent density throughout the board",
       "Easy to cut, drill, and machine",
-      "Available in multiple thicknesses (2.5mm to 25mm)",
+      "Available in multiple thicknesses (2mm to 25mm)",
       "Moisture-resistant and fire-retardant options available",
     ],
     applications: [
@@ -102,27 +103,28 @@ export const products: Product[] = [
     icon: "M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7",
   },
   {
-    slug: "laminates-veneers",
-    name: "Laminates & Veneers",
+    slug: "uv-marble-sheets",
+    name: "UV Marble Sheets",
     shortDescription:
-      "Decorative laminates and natural veneers — the finishing layer that transforms surfaces with colour, texture, and character.",
+      "High-gloss UV-coated marble-finish panels — a lightweight, cost-effective alternative to natural marble for stunning wall and surface applications.",
     description:
-      "We supply a comprehensive range of decorative laminates and natural wood veneers for surface finishing. Our laminates are available in hundreds of colours, textures, and finishes — from solid colours to wood grains, stone textures, and abstract patterns. Our veneers are sourced from the finest timber to bring natural beauty to furniture and interiors.",
+      "UV Marble Sheets are high-gloss panels with a realistic marble finish, produced using advanced UV coating technology. These sheets replicate the luxurious look of natural marble at a fraction of the cost and weight. They are waterproof, easy to install, and require virtually no maintenance — making them ideal for wall cladding, bathroom panels, kitchen backsplashes, and commercial interiors.",
     features: [
-      "Extensive range of colours, textures, and patterns",
-      "High-pressure and low-pressure laminate options",
-      "Natural wood veneers in multiple species",
-      "Scratch-resistant and anti-bacterial options",
-      "UV-resistant for exterior-grade use",
+      "Realistic natural marble finish with high-gloss UV coating",
+      "100% waterproof and moisture-resistant",
+      "Lightweight — easy to handle and install",
+      "Scratch-resistant and UV-stable surface",
+      "Available in a wide range of marble patterns and colours",
     ],
     applications: [
-      "Furniture surface finishing",
-      "Kitchen countertops & cabinets",
-      "Wall cladding & panelling",
-      "Commercial interiors & retail",
-      "Door & table top surfaces",
+      "Wall cladding & feature walls",
+      "Bathroom & kitchen panels",
+      "Elevator & lobby interiors",
+      "Reception desks & countertops",
+      "Hotel & commercial interiors",
     ],
     icon: "M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01",
+    cataloguePdf: "/arito-uv-catalogue.pdf",
   },
   {
     slug: "wpc-pvc",
