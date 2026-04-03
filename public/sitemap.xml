@@ -26,7 +26,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.aritogroup.com/products/laminates-veneers</loc>
+    <loc>https://www.aritogroup.com/products/uv-marble-sheets</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -41,7 +41,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.aritogroup.com/products/rubberwood</loc>
+    <loc>https://www.aritogroup.com/products/fingerjoint-rubberwood</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.aritogroup.com/products/veneer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.aritogroup.com/products/asa-laminates</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.aritogroup.com/products/base-ply</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

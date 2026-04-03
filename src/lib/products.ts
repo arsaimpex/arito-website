@@ -173,17 +173,17 @@ export const products: Product[] = [
     icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2",
   },
   {
-    slug: "rubberwood",
-    name: "Rubberwood",
+    slug: "fingerjoint-rubberwood",
+    name: "Fingerjoint Rubberwood",
     shortDescription:
-      "Sustainable plantation hardwood — a dense, workable timber prized for solid furniture, flooring, and structural joinery.",
+      "Sustainable plantation hardwood — finger-jointed for superior length and stability, prized for solid furniture, flooring, and structural joinery.",
     description:
-      "Rubberwood is a sustainable hardwood sourced from rubber tree plantations (Hevea brasiliensis) after their latex-producing life cycle is complete. It is a dense, workable timber with an attractive light grain, making it ideal for solid furniture, flooring, and joinery. We supply kiln-dried, treated rubberwood in various dimensions.",
+      "Fingerjoint Rubberwood is a sustainable hardwood sourced from rubber tree plantations (Hevea brasiliensis) after their latex-producing life cycle is complete. Smaller pieces are precision finger-jointed together to produce longer, stable boards with minimal waste. It is a dense, workable timber with an attractive light grain, making it ideal for solid furniture, flooring, and joinery. We supply kiln-dried, treated fingerjoint rubberwood in various dimensions.",
     features: [
       "Sustainable and eco-friendly timber source",
+      "Finger-jointed for superior length and dimensional stability",
       "Dense, strong, and durable",
       "Attractive light colour with fine grain",
-      "Easy to work with — turns, carves, and finishes well",
       "Kiln-dried and chemically treated for longevity",
     ],
     applications: [
@@ -194,6 +194,75 @@ export const products: Product[] = [
       "Toys & handicrafts",
     ],
     icon: "M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z",
+  },
+  {
+    slug: "veneer",
+    name: "Veneer",
+    shortDescription:
+      "Thin slices of natural wood — used to add beauty and character to surfaces, furniture, and architectural interiors.",
+    description:
+      "Veneer is a thin slice of natural wood, typically less than 3mm thick, peeled or sliced from logs. It is used to cover surfaces of furniture, doors, panels, and interiors to give them the rich appearance of solid wood at a lower cost. We supply veneers in a wide variety of wood species, grains, and finishes to suit every design requirement.",
+    features: [
+      "Natural wood grain with authentic look and feel",
+      "Available in a wide range of species and finishes",
+      "Cost-effective alternative to solid wood surfaces",
+      "Can be applied to MDF, plywood, and particle board",
+      "Available in various cuts — crown, quarter, and rift",
+    ],
+    applications: [
+      "Furniture surface finishing",
+      "Door skins & panelling",
+      "Wall cladding & ceiling panels",
+      "Architectural interiors",
+      "Custom cabinetry & millwork",
+    ],
+    icon: "M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01",
+  },
+  {
+    slug: "asa-laminates",
+    name: "ASA Laminates",
+    shortDescription:
+      "Advanced surface acrylic laminates — high-gloss, UV-resistant panels for premium furniture and interior surfaces.",
+    description:
+      "ASA (Acrylonitrile Styrene Acrylate) Laminates are premium surface finishing materials known for their exceptional gloss, UV resistance, and durability. Unlike traditional laminates, ASA laminates offer superior weather resistance and colour retention, making them suitable for both interior and exterior applications. We supply ASA laminates in a wide range of colours, textures, and finishes.",
+    features: [
+      "High-gloss finish with excellent colour retention",
+      "Superior UV and weather resistance",
+      "Scratch-resistant and anti-fingerprint options",
+      "Available in solid colours, wood grains, and textures",
+      "Suitable for both interior and exterior use",
+    ],
+    applications: [
+      "Modular kitchen shutters & cabinets",
+      "Wardrobe & furniture surfaces",
+      "Wall cladding & panelling",
+      "Commercial & retail interiors",
+      "Exterior facades & signage",
+    ],
+    icon: "M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm0 8a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1v-2zm0 8a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1v-2z",
+  },
+  {
+    slug: "base-ply",
+    name: "Base Ply",
+    shortDescription:
+      "Core and face veneer plywood base — the essential raw material for veneer pasting industries and plywood manufacturing.",
+    description:
+      "Base Ply is a foundational plywood product used as the substrate in veneer pasting industries. It consists of core veneer and face veneer layers that serve as the raw material for manufacturing finished plywood. Base Ply is essential for manufacturers who apply decorative veneers, laminates, or other surface finishes to produce final plywood products.",
+    features: [
+      "Available in various core veneer compositions",
+      "Smooth face veneer surface ready for pasting",
+      "Consistent thickness and flatness",
+      "Available in standard and custom sizes",
+      "Suitable for both hardwood and softwood veneer pasting",
+    ],
+    applications: [
+      "Veneer pasting & lamination industries",
+      "Plywood manufacturing raw material",
+      "Decorative plywood production",
+      "Custom panel manufacturing",
+      "Furniture & interior panel production",
+    ],
+    icon: "M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10",
   },
 ];
 

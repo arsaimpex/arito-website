@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { products } from "@/lib/products";
 
 export default function Home() {
@@ -9,6 +10,13 @@ export default function Home() {
         <div className="absolute inset-0 bg-[url('/hero-pattern.svg')] opacity-5" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 sm:py-36 relative">
           <div className="max-w-3xl">
+            <Image
+              src="/logo.svg"
+              alt="Arito Group"
+              width={100}
+              height={100}
+              className="w-20 h-20 sm:w-24 sm:h-24 invert mb-8 animate-fade-in"
+            />
             <p className="text-sm font-medium tracking-widest uppercase text-gray-400 mb-4 animate-fade-in">
               Trusted Since 3 Decades
             </p>
@@ -19,7 +27,7 @@ export default function Home() {
             <p className="text-lg sm:text-xl text-gray-300 leading-relaxed mb-10 max-w-2xl animate-fade-in-up animate-delay-100">
               We supply a meticulously curated range of MDF, Plywood, Hardboard,
               Laminates, Veneers, WPC/PVC, Softboard and allied materials to
-              clients across India.
+              clients across India through our channel partners.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up animate-delay-200">
               <Link
@@ -44,11 +52,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             <div>
-              <p className="text-3xl sm:text-4xl font-bold text-gray-900">30+</p>
+              <p className="text-3xl sm:text-4xl font-bold text-gray-900">50+</p>
               <p className="text-sm text-gray-500 mt-1">Years of Experience</p>
             </div>
             <div>
-              <p className="text-3xl sm:text-4xl font-bold text-gray-900">8+</p>
+              <p className="text-3xl sm:text-4xl font-bold text-gray-900">11+</p>
               <p className="text-sm text-gray-500 mt-1">Product Categories</p>
             </div>
             <div>
@@ -75,9 +83,10 @@ export default function Home() {
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
               For over 3 decades, Arito has been the industry&apos;s trusted
-              source for essential wood panel products. We supply a meticulously
-              curated range of MDF, plywood, hardboard, laminates, veneers,
-              WPC/PVC, softboard and allied materials to clients across India.
+              source for finest wood panel products. We supply a meticulously
+              curated range of MDF, plywood, fingerjoint rubberwood, hardboard,
+              veneers, WPC/PVC, softboard and allied materials to clients
+              across India.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
               Our reputation is not built on promises, but on three decades of
