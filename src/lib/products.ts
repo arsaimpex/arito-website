@@ -264,6 +264,29 @@ export const products: Product[] = [
     ],
     icon: "M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10",
   },
+  {
+    slug: "lap-desks-clipboards",
+    name: "Lap Desks & Clipboards",
+    shortDescription:
+      "Portable writing surfaces — lightweight, sturdy lap desks and clipboards crafted from quality board materials for everyday use.",
+    description:
+      "Our Lap Desks and Clipboards are manufactured from high-quality MDF and hardboard, designed for comfortable writing, reading, and working on the go. Available in a range of sizes and finishes, these products are popular across schools, offices, hospitals, and households. We supply in bulk to institutions, distributors, and retailers across India.",
+    features: [
+      "Made from premium MDF and hardboard",
+      "Smooth writing surface with clean edges",
+      "Lightweight yet durable construction",
+      "Available in multiple sizes and finishes",
+      "Bulk supply for institutional and retail orders",
+    ],
+    applications: [
+      "Schools & educational institutions",
+      "Office & corporate use",
+      "Hospitals & clinics",
+      "Household & study use",
+      "Retail & stationery distribution",
+    ],
+    icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01",
+  },
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {
