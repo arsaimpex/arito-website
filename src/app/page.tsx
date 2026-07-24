@@ -56,7 +56,7 @@ export default function Home() {
               <p className="text-sm text-gray-500 mt-1">Years of Experience</p>
             </div>
             <div>
-              <p className="text-3xl sm:text-4xl font-bold text-gray-900">12+</p>
+              <p className="text-3xl sm:text-4xl font-bold text-gray-900">15+</p>
               <p className="text-sm text-gray-500 mt-1">Product Categories</p>
             </div>
             <div>

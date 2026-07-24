@@ -287,6 +287,75 @@ export const products: Product[] = [
     ],
     icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01",
   },
+  {
+    slug: "shipping-logistics",
+    name: "Shipping & Logistics",
+    shortDescription:
+      "End-to-end transport and logistics solutions — reliable shipping services for businesses across India.",
+    description:
+      "Arito offers comprehensive shipping and logistics services built on decades of experience in moving goods across India. Our well-established transport network connects Jaipur, Kolkata, Mumbai, and beyond — offering reliable, cost-effective shipping for businesses of all sizes. Whether you need to move raw materials, finished goods, or bulk cargo, we provide end-to-end logistics support with trusted transport partners.",
+    features: [
+      "PAN India delivery network",
+      "Bulk, part-load, and full-load shipping options",
+      "Expert handling of heavy and fragile cargo",
+      "Real-time order tracking and coordination",
+      "Competitive freight rates with reliable timelines",
+    ],
+    applications: [
+      "Raw material & finished goods transport",
+      "Warehouse-to-warehouse transfers",
+      "Project site delivery for contractors",
+      "Multi-city distribution for large orders",
+      "Last-mile delivery to retail & dealers",
+    ],
+    icon: "M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0",
+  },
+  {
+    slug: "5d-sheets",
+    name: "5D Sheets",
+    shortDescription:
+      "Textured 3D-effect wall panels — stunning visual depth and dimension for feature walls and modern interiors.",
+    description:
+      "5D Sheets are decorative wall panels that create a striking three-dimensional visual effect on flat surfaces. These panels combine depth, texture, and high-definition printing to produce a lifelike 5D appearance that transforms ordinary walls into stunning feature surfaces. They are lightweight, easy to install, and available in a wide range of designs — from natural stone and brick to abstract and geometric patterns.",
+    features: [
+      "Realistic 3D visual depth effect",
+      "High-definition printed surface",
+      "Lightweight and easy to install",
+      "Waterproof and easy to clean",
+      "Available in a wide range of designs and textures",
+    ],
+    applications: [
+      "Feature walls & accent walls",
+      "Living room & bedroom interiors",
+      "Hotel & restaurant decor",
+      "Retail & showroom displays",
+      "Office reception & lobby areas",
+    ],
+    icon: "M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z",
+  },
+  {
+    slug: "melamine",
+    name: "Melamine",
+    shortDescription:
+      "Industrial-grade melamine resin — the essential raw material for laminate manufacturing, adhesive formulation, and surface coating.",
+    description:
+      "Melamine is a versatile organic compound widely used as a raw material in the wood panel and laminate industry. It is a key ingredient in the production of melamine-formaldehyde resin, which is used for manufacturing high-pressure laminates, adhesives, and surface coatings. We supply high-purity melamine powder in bulk to manufacturers across India.",
+    features: [
+      "High-purity industrial-grade melamine powder",
+      "Consistent quality for reliable formulation",
+      "Bulk supply for manufacturing operations",
+      "Used in resin, adhesive, and coating production",
+      "Competitively priced with reliable supply chain",
+    ],
+    applications: [
+      "High-pressure laminate manufacturing",
+      "Melamine-formaldehyde resin production",
+      "Adhesive formulation for plywood & MDF",
+      "Surface coating & impregnation",
+      "Moulding compound production",
+    ],
+    icon: "M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z",
+  },
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {
